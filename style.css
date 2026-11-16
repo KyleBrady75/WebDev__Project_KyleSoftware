@@ -252,8 +252,8 @@ p {
     border-radius: 2%;
     box-sizing: border-box;
     position: fixed;
-    top: 350px; 
-    margin-left: 50px;              
+    top: 33%; 
+    margin-left: 3%;              
 }
 
 .ferrari812 {
@@ -274,7 +274,7 @@ p {
 
 
 .gallery_description {
-    background-color: #55adff;
+    background-color: white;
 
     border: 3px solid white;
 
@@ -284,6 +284,8 @@ p {
     max-width: calc(100% - 40px);
 
     box-sizing: border-box;
+    border-radius: 10px;
+    border-color: #55adff;
 
     position: relative;
 
