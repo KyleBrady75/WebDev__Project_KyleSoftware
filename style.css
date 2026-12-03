@@ -2,8 +2,8 @@
     --bg: #f5f8fc;
     --surface: #ffffff;
     --spec-bg: #f3f8ff;
-    --text: #17233f;
-    --muted: #333333;
+    --text: #202b3c;
+    --muted: #64748b;
     --accent: #0759ad;
     --border: #dce8f5;
 }
@@ -13,7 +13,7 @@ body.dark {
     --surface: #161f33;
     --spec-bg: #1e2a45;
     --text: #e6edf7;
-    --muted: #b8c4d9;
+    --muted: #a9b8ce;
     --accent: #4da3ff;
     --border: #283655;
 }
@@ -284,6 +284,64 @@ p {
     max-width: 90%;
     box-sizing: border-box;
     margin: 20px auto;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    width: 100%;
+}
+.form form {
+    background-color: white;
+    padding: 30px;
+    border: 3px solid #0759ad;
+    border-radius: 10px;
+    text-decoration-color: black;
+}
+
+/* Dark Mode */
+body.dark {
+    background-color: #222;
+    color: white;
+}
+
+/* Keep form text white in dark mode */
+body.dark .form {
+    color: white;
+}
+
+body.dark .form form {
+    background-color: #333;
+    color: white;
+    border: 3px solid #116cf5;
+}
+
+body.dark .form label {
+    color: white;
+}
+
+body.dark .form input,
+body.dark .form select {
+    color: white;
+    background-color: #444;
+}
+
+.form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #116cf5;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+body.dark .form textarea {
+    background-color: #444;
+    color: white;
+    border: 2px solid #116cf5;
 }
 
 @media (max-width: 950px) {
